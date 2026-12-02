@@ -6,7 +6,7 @@ A responsive expense tracking application built with React, Tailwind CSS, and Re
 
 Check out the live application hosted on Vercel:
 
-[View Expense Tracker](YOUR_VERCEL_URL)
+[View Expense Tracker](https://expense-tracker-red-theta-55.vercel.app/)
 
 ## ✨ Features
 
